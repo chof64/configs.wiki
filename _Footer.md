@@ -1,0 +1,1 @@
+<sub>*These codes and the wiki are a representation of my notes and experiences, and their usage is at your own risk. While I have made efforts to ensure accuracy, I do not guarantee the correctness, completeness, or suitability for any particular purpose.</sub>
